@@ -136,7 +136,7 @@ const PRATICAS = {
           {
             texto: "O que caracteriza um mercado emergente?",
             opcoes: [
-              "Ausência de jogadores",
+              "Poucos jogadores e gasto médio por pessoa muito alto",
               "Crescimento rápido e menor gasto médio por jogador",
               "Preços iguais aos dos países ricos"
             ],
@@ -146,7 +146,7 @@ const PRATICAS = {
           {
             texto: "Uma pesquisa ouviu só estúdios dos Estados Unidos. Como usar no seu projeto?",
             opcoes: [
-              "Como prova do que ocorre aqui",
+              "Como prova do que ocorre aqui, porque o mercado é global",
               "Com cautela, dizendo que a amostra não inclui o Brasil",
               "Não dá para usar de nenhuma forma"
             ],
@@ -155,7 +155,7 @@ const PRATICAS = {
           },
           {
             texto: "Seu jogo depende de atualizações toda semana. Qual é o maior risco para um estúdio de três pessoas?",
-            opcoes: ["Ter jogadores demais no Brasil", "Vender uma única vez", "Não conseguir manter o ritmo de conteúdo"],
+            opcoes: ["Ter jogadores demais no Brasil", "Ter de pagar uma nova taxa de publicação por semana", "Não conseguir manter o ritmo de conteúdo"],
             certa: "Não conseguir manter o ritmo de conteúdo",
             porque: "Jogo como serviço exige equipe e caixa por muito tempo."
           }
@@ -249,13 +249,13 @@ const PRATICAS = {
         perguntas: [
           {
             texto: "Um jogador critica o jogo com educação no Discord. O que fazer?",
-            opcoes: ["Apagar a mensagem", "Agradecer, responder e registrar o ponto", "Expulsar o jogador"],
+            opcoes: ["Apagar a mensagem para não influenciar outros jogadores", "Agradecer, responder e registrar o ponto", "Expulsar o jogador"],
             certa: "Agradecer, responder e registrar o ponto",
             porque: "Apagar críticas educadas destrói a confiança."
           },
           {
             texto: "Qual é uma boa regra de convivência?",
-            opcoes: ["Ataques a pessoas levam a aviso e, na repetição, a banimento", "Seja legal", "É proibido discordar"],
+            opcoes: ["Ataques a pessoas levam a aviso e, na repetição, a banimento", "Seja legal", "Críticas ao jogo só podem ser enviadas por mensagem privada"],
             certa: "Ataques a pessoas levam a aviso e, na repetição, a banimento",
             porque: "A regra diz o que não pode e o que acontece."
           },
@@ -263,7 +263,7 @@ const PRATICAS = {
             texto: "Qual persona é mais útil?",
             opcoes: [
               "A que foi criada com base em entrevistas e dados",
-              "A que descreve o próprio designer",
+              "A que descreve o jogador ideal imaginado pelo designer",
               "A que repete um estereótipo de gamer"
             ],
             certa: "A que foi criada com base em entrevistas e dados",
@@ -330,14 +330,14 @@ const PRATICAS = {
         perguntas: [
           {
             texto: "Seu jogo é voltado a crianças. O que o ECA Digital diz sobre caixas de recompensa pagas?",
-            opcoes: ["Elas são proibidas nesse tipo de jogo", "São livres se custarem pouco", "São obrigatórias"],
+            opcoes: ["Elas são proibidas nesse tipo de jogo", "São livres se custarem pouco", "São permitidas se a chance de cada prêmio for informada"],
             certa: "Elas são proibidas nesse tipo de jogo",
             porque: "A Lei nº 15.211/2025 trata da proteção de crianças e adolescentes em ambientes digitais."
           },
           {
             texto: "Qual loja é mais transparente?",
             opcoes: [
-              "A que mostra só o preço em cristais",
+              "A que mostra o preço em cristais, com desconto nos pacotes maiores",
               "A que mostra o preço em reais antes da compra",
               "A que esconde o valor até o fim"
             ],
@@ -390,19 +390,19 @@ const PRATICAS = {
         perguntas: [
           {
             texto: "Jogos parecidos custam de R$ 25 a R$ 35. Você quer cobrar R$ 60. O que precisa mostrar?",
-            opcoes: ["Que a equipe trabalhou muito", "Que o jogo é novo", "Um diferencial que o jogador perceba"],
+            opcoes: ["Que a equipe trabalhou muito", "Que o custo de produção foi maior que o previsto", "Um diferencial que o jogador perceba"],
             certa: "Um diferencial que o jogador perceba",
             porque: "O jogador compara valor, e não o esforço do estúdio."
           },
           {
             texto: "Por que lançar uma demonstração antes?",
-            opcoes: ["Para gerar listas de desejos e receber opiniões", "Para dar o jogo completo", "Para evitar avaliações"],
+            opcoes: ["Para gerar listas de desejos e receber opiniões", "Para dar o jogo completo", "Para vender o jogo completo antes de ele ficar pronto"],
             certa: "Para gerar listas de desejos e receber opiniões",
             porque: "As listas de desejos avisam o jogador no lançamento e nos descontos."
           },
           {
             texto: "Qual é a principal vantagem do preço regional?",
-            opcoes: ["Cobrar mais dos brasileiros", "Adequar o valor ao poder de compra de cada país", "Dispensar a tradução"],
+            opcoes: ["Cobrar mais dos brasileiros", "Adequar o valor ao poder de compra de cada país", "Manter o mesmo lucro por cópia em todos os países"],
             certa: "Adequar o valor ao poder de compra de cada país",
             porque: "Um preço só convertido do dólar pode ficar fora da realidade local."
           }
@@ -452,7 +452,7 @@ const PRATICAS = {
           },
           {
             texto: "O jogador pagou para remover anúncios. O que ele ainda pode ver?",
-            opcoes: ["Todos os intersticiais", "O vídeo premiado, se escolher assistir", "Banners maiores"],
+            opcoes: ["Todos os intersticiais", "O vídeo premiado, se escolher assistir", "Os intersticiais, mas só entre as fases"],
             certa: "O vídeo premiado, se escolher assistir",
             porque: "Deixe claro, antes da compra, o que será removido."
           },
@@ -461,7 +461,7 @@ const PRATICAS = {
             opcoes: [
               "Nada, se o jogo for gratuito",
               "Há restrições a anúncios e à coleta de dados",
-              "Os anúncios precisam ser mais longos"
+              "Os anúncios podem usar os dados se os pais jogarem junto"
             ],
             certa: "Há restrições a anúncios e à coleta de dados",
             porque: "Confira a lei e as regras da loja e da rede de anúncios."
@@ -513,13 +513,13 @@ const PRATICAS = {
         perguntas: [
           {
             texto: "O estúdio deixou o avanço mais lento para vender aceleradores. O que aconteceu?",
-            opcoes: ["O jogo ficou mais profundo", "A monetização piorou o design de propósito", "Nada mudou para quem não paga"],
+            opcoes: ["O jogo ficou mais profundo, porque passou a exigir planejamento", "A monetização piorou o design de propósito", "Nada mudou para quem não paga"],
             certa: "A monetização piorou o design de propósito",
             porque: "Criar um problema para vender a solução é um padrão manipulativo."
           },
           {
             texto: "Qual é o custo escondido de um passe por temporada?",
-            opcoes: ["O preço da cápsula na loja", "A trilha gratuita", "Produzir conteúdo novo o tempo todo"],
+            opcoes: ["O preço da cápsula na loja", "As recompensas que os jogadores deixam de pegar", "Produzir conteúdo novo o tempo todo"],
             certa: "Produzir conteúdo novo o tempo todo",
             porque: "Se a equipe não dá conta, a temporada atrasa e o público percebe."
           }
@@ -567,13 +567,13 @@ const PRATICAS = {
         perguntas: [
           {
             texto: "O advergame parece um jogo comum e não informa que é propaganda. Qual é o problema?",
-            opcoes: ["Falta um ranking", "Falta a identificação publicitária", "O jogo é curto"],
+            opcoes: ["Falta um ranking", "Falta a identificação publicitária", "Falta um botão para comprar o produto"],
             certa: "Falta a identificação publicitária",
             porque: "O jogador tem direito de saber que está diante de publicidade."
           },
           {
             texto: "O jogo da marca é divertido, mas ninguém lembra o produto. O que falhou?",
-            opcoes: ["A quantidade de fases", "A ligação entre a jogabilidade e a mensagem", "O preço"],
+            opcoes: ["A quantidade de fases em que a marca aparece no cenário", "A ligação entre a jogabilidade e a mensagem", "O preço"],
             certa: "A ligação entre a jogabilidade e a mensagem",
             porque: "Teste perguntando ao jogador o que ele entendeu."
           }
@@ -643,7 +643,7 @@ const PRATICAS = {
           {
             texto: "O que ajuda um assistente de IA a descrever bem o seu jogo?",
             opcoes: [
-              "Texto escondido na página",
+              "Textos diferentes em cada site, para aparecer em mais buscas",
               "Informações claras e iguais no site, na loja e no press kit",
               "Repetir a palavra jogo cem vezes"
             ],
@@ -655,7 +655,7 @@ const PRATICAS = {
             opcoes: [
               "Jogo de quebra-cabeça em que você conserta relógios que voltam no tempo",
               "Uma experiência única e inesquecível",
-              "Bem-vindo à nossa página"
+              "Uma aventura épica, emocionante e inovadora, feita por apaixonados por jogos"
             ],
             certa: "Jogo de quebra-cabeça em que você conserta relógios que voltam no tempo",
             porque: "Ela diz o gênero e o que há de diferente."
@@ -722,13 +722,13 @@ const PRATICAS = {
         perguntas: [
           {
             texto: "Quando mandar mensagem aos contatos?",
-            opcoes: ["Em poucos dias, lembrando a conversa", "Só no lançamento", "Todo dia, até responderem"],
+            opcoes: ["Em poucos dias, lembrando a conversa", "Só no lançamento, para não incomodar antes da hora", "Todo dia, até responderem"],
             certa: "Em poucos dias, lembrando a conversa",
             porque: "Uma frase sobre o que conversaram ajuda a pessoa a lembrar."
           },
           {
             texto: "Muita gente travou na mesma parte da demo. O que isso indica?",
-            opcoes: ["Um problema a corrigir antes de divulgar mais", "Que o público é ruim", "Que o jogo é profundo"],
+            opcoes: ["Um problema a corrigir antes de divulgar mais", "Que o público é ruim", "Que o jogo tem o desafio que os fãs procuram"],
             certa: "Um problema a corrigir antes de divulgar mais",
             porque: "Um evento também é um grande teste com usuários."
           }
@@ -792,13 +792,13 @@ const PRATICAS = {
         perguntas: [
           {
             texto: "Você quer saber em que fase as pessoas param. O que coletar?",
-            opcoes: ["Nome completo e endereço", "O evento de início e fim de fase", "A lista de contatos"],
+            opcoes: ["Nome completo e endereço", "O evento de início e fim de fase", "O tempo total de jogo de cada pessoa no mês"],
             certa: "O evento de início e fim de fase",
             porque: "Colete só o que será usado em uma decisão."
           },
           {
             texto: "O que é um parâmetro em um evento?",
-            opcoes: ["O preço da ferramenta", "Um detalhe do evento, como o número da fase", "O nome do analista"],
+            opcoes: ["O nome do relatório em que o evento aparece", "Um detalhe do evento, como o número da fase", "O nome do analista"],
             certa: "Um detalhe do evento, como o número da fase",
             porque: "Evento: fase_concluida. Parâmetro: fase = 3."
           }
@@ -870,7 +870,7 @@ const PRATICAS = {
           },
           {
             texto: "O CTR é alto, mas a taxa de conversão é muito baixa. Onde investigar primeiro?",
-            opcoes: ["No anúncio, que ninguém nota", "Na página da loja, que pode não cumprir o que o anúncio promete", "No servidor do jogo"],
+            opcoes: ["No anúncio, que precisa chamar mais atenção para receber cliques", "Na página da loja, que pode não cumprir o que o anúncio promete", "No servidor do jogo"],
             certa: "Na página da loja, que pode não cumprir o que o anúncio promete",
             porque: "As pessoas clicam, mas desistem ao chegar à loja. O público do anúncio também pode estar errado."
           },
@@ -942,13 +942,13 @@ const PRATICAS = {
         perguntas: [
           {
             texto: "No teste A/B, você mudou a imagem, o texto e o público. O que dá para concluir?",
-            opcoes: ["Que a imagem é melhor", "Que os três ajudaram", "Não dá para saber qual mudança fez efeito"],
+            opcoes: ["Que a imagem é melhor", "Que as três mudanças juntas sempre vão funcionar melhor", "Não dá para saber qual mudança fez efeito"],
             certa: "Não dá para saber qual mudança fez efeito",
             porque: "Mude uma variável por vez."
           },
           {
             texto: "O anúncio promete um jogo grátis, mas a página mostra um preço. O que vai acontecer?",
-            opcoes: ["As pessoas saem da página, e a verba se perde", "A conversão aumenta", "Nada, porque o clique já contou"],
+            opcoes: ["As pessoas saem da página, e a verba se perde", "A conversão aumenta, porque mais pessoas entram na página", "Nada, porque o clique já contou"],
             certa: "As pessoas saem da página, e a verba se perde",
             porque: "O anúncio e a página de destino precisam dizer a mesma coisa."
           }
@@ -1002,13 +1002,13 @@ const PRATICAS = {
           },
           {
             texto: "O estúdio pagou pelo vídeo. O que não pode faltar?",
-            opcoes: ["Uma nota 10", "O aviso claro de que é publicidade", "A opinião do estúdio"],
+            opcoes: ["Um elogio combinado antes com o estúdio", "O aviso claro de que é publicidade", "A opinião do estúdio"],
             certa: "O aviso claro de que é publicidade",
             porque: "O aviso vale também quando o pagamento é em produto."
           },
           {
             texto: "Você usou IA para criar a imagem do anúncio. O que conferir?",
-            opcoes: ["Só as cores", "Direitos, erros visuais e se ela mostra o jogo de verdade", "Nada, porque a IA já conferiu"],
+            opcoes: ["Só as cores e o tamanho, porque a imagem criada por IA não tem dono", "Direitos, erros visuais e se ela mostra o jogo de verdade", "Nada, porque a IA já conferiu"],
             certa: "Direitos, erros visuais e se ela mostra o jogo de verdade",
             porque: "Uma imagem que não corresponde ao jogo gera reembolso e avaliação ruim."
           }
@@ -1068,14 +1068,14 @@ const PRATICAS = {
           },
           {
             texto: "Um site estima que o concorrente vendeu 50 mil cópias. Como usar o número?",
-            opcoes: ["Como dado oficial", "Como meta mínima do seu jogo", "Como estimativa, informando a fonte e o método"],
+            opcoes: ["Como dado oficial, porque o número está publicado", "Como meta mínima do seu jogo", "Como estimativa, informando a fonte e o método"],
             certa: "Como estimativa, informando a fonte e o método",
             porque: "Só o estúdio e a loja conhecem o valor exato."
           },
           {
             texto: "Qual frase posiciona melhor o jogo?",
             opcoes: [
-              "O melhor jogo de fazenda do mundo",
+              "O jogo de fazenda mais completo, bonito e divertido do mundo, para todas as idades",
               "Para quem tem 15 minutos por dia, uma fazenda que cresce sem cobrança",
               "Um jogo para todas as pessoas"
             ],
