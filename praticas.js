@@ -207,6 +207,13 @@ const PRATICAS = {
     ]
   },
   5: {
+    video: {
+      youtube: "ygsxeKe63qg",
+      titulo: "Público-alvo e persona",
+      duracao: "2 min 12 s",
+      credito: "Design Empreendedor",
+      observe: "que informação a persona tem e o público-alvo não tem?"
+    },
     atividades: [
       {
         id: "cinco",
@@ -267,6 +274,13 @@ const PRATICAS = {
     ]
   },
   6: {
+    video: {
+      youtube: "DCiPTP_ANBc",
+      titulo: "Loot boxes e o ECA Digital",
+      duracao: "1 min 11 s",
+      credito: "Inteligov",
+      observe: "para quais jogos vale a proibição das loot boxes?"
+    },
     atividades: [
       {
         id: "economia",
@@ -568,6 +582,13 @@ const PRATICAS = {
     ]
   },
   11: {
+    video: {
+      youtube: "qs6R3zKzegI",
+      titulo: "O que é SEO",
+      duracao: "2 min 59 s",
+      credito: "Escola de SEO",
+      observe: "o que dessas ideias também serve para a página do seu jogo na loja?"
+    },
     atividades: [
       {
         id: "siglas",
@@ -644,6 +665,13 @@ const PRATICAS = {
     ]
   },
   12: {
+    video: {
+      youtube: "rLY29BGmtBs",
+      titulo: "A gamescom latam 2026 em números",
+      duracao: "1 min 9 s",
+      credito: "gamescom latam",
+      observe: "que números ajudariam um estúdio pequeno a decidir se vale participar?"
+    },
     atividades: [
       {
         id: "eventos",
@@ -779,6 +807,13 @@ const PRATICAS = {
     ]
   },
   14: {
+    video: {
+      youtube: "mjizD6DkvH4",
+      titulo: "O que é LTV e como calcular",
+      duracao: "2 min 25 s",
+      credito: "ACE Ventures",
+      observe: "o que acontece com o LTV quando mais jogadores abandonam o jogo?"
+    },
     atividades: [
       {
         id: "formulas",
@@ -850,6 +885,13 @@ const PRATICAS = {
     ]
   },
   15: {
+    video: {
+      youtube: "71LD3XyOVLY",
+      titulo: "O que é tráfego pago",
+      duracao: "2 min 26 s",
+      credito: "O Novo Mercado",
+      observe: "que dados do público você usaria para segmentar o anúncio do seu jogo?"
+    },
     atividades: [
       {
         id: "objetivos",
@@ -975,6 +1017,13 @@ const PRATICAS = {
     ]
   },
   17: {
+    video: {
+      youtube: "SjNMKb46n80",
+      titulo: "Como montar uma análise SWOT",
+      duracao: "2 min 19 s",
+      credito: "Sebrae Talks",
+      observe: "o que está dentro do estúdio e o que vem de fora dele?"
+    },
     atividades: [
       {
         id: "concorrentes",
